@@ -1,0 +1,22 @@
+
+FINTECH DATA ANALYSIS REPORT
+
+Project: Cryptocurrency Market Analysis
+API: CoinGecko
+Tool: Python and Google Colab
+
+Total Cryptocurrencies: 4
+
+Average Price: 15727.92 USD
+
+Total Market Capitalization: 1543808743397.00 USD
+
+Average 24-Hour Price Change:
+3.01%
+
+Top Cryptocurrency by Market Cap:
+Bitcoin
+
+Conclusion:
+Cryptocurrency market data was collected,
+cleaned, analysed and visualized using Python.

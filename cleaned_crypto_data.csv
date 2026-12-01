@@ -1,0 +1,5 @@
+id,symbol,name,current_price,market_cap,total_volume,price_change_percentage_24h
+bitcoin,btc,Bitcoin,61125.0,1230037408830,35909021879,3.00109
+ethereum,eth,Ethereum,1711.95,209357241483,13612602834,3.46489
+ripple,xrp,XRP,0.955202,60678569373,1386927570,1.90764
+solana,sol,Solana,73.79,43735523711,2534286706,3.65516
